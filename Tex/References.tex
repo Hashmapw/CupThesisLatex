@@ -1,0 +1,11 @@
+\nocite{*}
+\makeatletter
+\defbibheading{cuprefhead}[\bibname]{%
+  \clearpage
+  \phantomsection
+  \addcontentsline{toc}{chapter}{#1}%
+  \cup@makeschapterhead{#1}%
+  \markboth{#1}{#1}%
+}
+\makeatother
+\printbibliography[heading=cuprefhead]
